@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create an Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="card">
+  <h2>Create an Account</h2>
+
+  <form class="form">
+
+    <div class="row">
+      <label>
+        First Name
+        <input type="text" required>
+      </label>
+
+      <label>
+        Last Name
+        <input type="text" required>
+      </label>
+    </div>
+
+    <label>
+      E-mail
+      <input type="email" required>
+    </label>
+
+    <p class="note">We’ll never share your email with anyone else.</p>
+
+    <div class="gender">
+      <label><input type="radio" name="gender" required> Male</label>
+      <label><input type="radio" name="gender"> Female</label>
+    </div>
+
+    <div class="row">
+      <label>
+        Country
+        <select required>
+          <option value="">Select</option>
+          <option>Ukraine</option>
+          <option>Poland</option>
+        </select>
+      </label>
+
+      <label>
+        City
+        <input type="text" required>
+      </label>
+    </div>
+
+    <button type="submit" class="btn">Sign Up</button>
+
+    <p class="policy">
+      By clicking the ‘Sign Up’ button, you confirm that you accept our 
+      <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>
+    </p>
+
+    <p class="login">
+      Have an account? <a href="#">Log In</a>
+    </p>
+
+  </form>
+</div>
+
+</body>
+</html>
